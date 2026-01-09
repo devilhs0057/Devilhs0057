@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Himanshu Thakur</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: red;
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    animation: bgMove 5s infinite alternate;
+}
+
+/* Background animation */
+@keyframes bgMove {
+    0% { background-color: #ff0000; }
+    50% { background-color: #cc0000; }
+    100% { background-color: #ff3333; }
+}
+
+/* Card animation */
+.card {
+    background: rgba(0, 0, 0, 0.35);
+    padding: 30px;
+    width: 90%;
+    max-width: 420px;
+    border-radius: 18px;
+    text-align: center;
+    animation: fadeUp 1.5s ease;
+}
+
+/* Text animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    margin-bottom: 10px;
+    animation: glow 2s infinite alternate;
+}
+
+/* Name glow */
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px white;
+    }
+    to {
+        text-shadow: 0 0 20px yellow;
+    }
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+a {
+    color: #00ffcc;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: yellow;
+    font-size: 19px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Himanshu Thakur</h1>
+    <p><strong>Date of Birth:</strong> 12/07/2008</p>
+    <p><strong>Study:</strong> Class 12th (Mid)</p>
+    <p><strong>Telegram ID:</strong><br>
+        <a href="https://t.me/Thakurji0057" target="_blank">
+            @Thakurji0057
+        </a>
+    </p>
+</div>
+
+</body>
+</html>
